@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi 👋 I'm Pixel Guy
 
-<!--
-**pxguy/pxguy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I fix bugs, improve small issues, and write clean code
 
-Here are some ideas to get you started:
+### Skills
+- JavaScript / TypeScript
+- Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- Bug fixes and small refactors
+- Writing and fixing tests
+- Improving documentation
+
+### Goal
+Contributing to open source projects and small bounties
